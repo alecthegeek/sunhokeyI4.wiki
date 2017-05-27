@@ -1,6 +1,45 @@
 The printer arrives as single box of parts.
 
-![[box1.jpg]]
+[[box1.jpg]]
 
 For reference, that sheet of paper is A4 size
+
+A top tray contains the vertical frame, top acrylic panel, motors, sensors, screws,
+X bar and most other components.
+
+[[box2.jpg]]
+
+The bottom of the box contains the assembled base and hot bed, a bag of miscellaneous parts
+such as the power cable etc. My printer also came with two boxes of filament.
+
+[[box3.jpg]]
+
+The bottom of the box with only the base and heated bed
+
+
+[[box4.jpg]]
+
+When you get all the parts spread on the table this is what you end up with
+
+[[box6.jpg]]
+
+The first the problem is to locate the SS card with the instructions. It's in the bag
+miscellaneous parts from the bottom of the box.
+
+[[box5.jpg]]
+
+Backup the contents of the SD card! (I copied mine to Google Drive so I could share it as well)
+
+Assembly takes approx 2-3 hours, although your mileage may vary.
+The assembly
+[instructions](https://docs.google.com/presentation/d/1Yrcafnai36-m9wkK1p4dVV6rfPlupr72Q2QpMUdWFPs/edit?usp=sharing)
+are not brilliant and it's sometimes confusing on which side or in which orientation parts
+should be fitted.
+
+The wiring requires particular attention as on my device wires were not
+labelled on one end. Take care and check everything very carefully.
+
+Another thing to be aware of is that some wiring is already fitted but
+tucked away in the base.
+You'll need to fish it out to connect it.
 

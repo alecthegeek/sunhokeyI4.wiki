@@ -2,11 +2,11 @@ This wiki is a set of notes with information gleaned when building and using a [
 
 It was purchased in May 2017 for US$346.48 with free shipping to Australia from China.
 
-[Assembly]
-[Set Up]
-[General Use]
-[Useful links]
-[Other Notes]
+* [[Assembly]]
+* [[Set Up]]
+* [[General Use]]
+* [[Useful links]]
+* [[Other Notes]]
 
 If you have questions or suggestions please raise a GitHub issue.
 

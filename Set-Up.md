@@ -15,3 +15,7 @@ Suggested Settings. To be verified
 
 https://makerware.thingiverse.com/groups/prusa-i3/topic:5700#comment-1118777
 
+
+# Putting tension on the X belt
+
+

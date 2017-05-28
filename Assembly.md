@@ -4,8 +4,8 @@ The printer arrives as single box of parts.
 
 For reference, that sheet of paper is A4 size
 
-A top tray contains the vertical frame, top acrylic panel, motors, sensors, screws,
-X bar and most other components.
+A top tray contains the vertical frame, acrylic panels, motors, sensors, screws,
+X axis bar and most other components.
 
 [[box2.jpg]]
 

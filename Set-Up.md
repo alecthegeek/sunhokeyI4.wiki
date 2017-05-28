@@ -7,3 +7,11 @@ In order to use a 3D printer you need three different bits of software.
 2. 3D printer hosting software such as Printrun or Octoprint. This may be optional if your printer has an SD card slot and can use a GCode file directly. The I4 does have an SD card slot, but it is in such an awkward position that it's useless. I'm using Repetier on my Mac, but plan to use Octoprint with a Raspberry Pi tethered to the printer
 
 3. Slicer software that takes your STL model and converts it to gcode that is understood by the printer. I am using Slic3R
+
+
+# Setting up Slic3r
+
+Suggested Settings. To be verified
+
+https://makerware.thingiverse.com/groups/prusa-i3/topic:5700#comment-1118777
+

@@ -39,7 +39,7 @@ should be fitted.
 The wiring requires particular attention as on my device wires were not
 labelled on one end. Take care and check everything very carefully.
 
-* VERY IMPORTANT: Check the voltage setting on your power supply (step 37 in the instructions) *before* you start assembly. You have to remove the heat bed to check it if you wait until step 27 :-(.
+* Check the voltage setting on your power supply (step 37 in the instructions) *before* you start assembly. You have to remove the heat bed to check it if you wait until step 27 :-(.
 
 * When wiring up the extruder assembly be careful to wire up the power supply for the heater (thicker wires) and
 the fan to the correct sockets.
@@ -49,4 +49,10 @@ tucked away in the base.
 You'll need to fish it out to connect it.
 
 * When plugging wiring into the circuit board it's probably worth wearing an antistatic strap if you have -- although you will need to connect the machine and yourself to earth. It's quite easy to touch the board in the cramped space.
+
+* It's very easy to get the wire plugs for the Z and Y axis sensors mixed up. They are located close together
+and are not labeled. Make sure you need enough slack wire to able to switch them easily if testing does show
+they need to be swapped.
+
+
 

@@ -48,3 +48,5 @@ the fan to the correct sockets.
 tucked away in the base.
 You'll need to fish it out to connect it.
 
+* When plugging wiring into the circuit board it's probably worth wearing an antistatic strap if you have -- although you will need to connect the machine and yourself to earth. It's quite easy to touch the board in the cramped space.
+

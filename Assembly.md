@@ -23,7 +23,7 @@ When you get all the parts spread on the table this is what you end up with
 
 [[box6.jpg]]
 
-The first the problem is to locate the SS card with the instructions. It's in the bag
+The first the problem is to locate the SD card with the instructions. It's in the bag
 miscellaneous parts from the bottom of the box.
 
 [[box5.jpg]]

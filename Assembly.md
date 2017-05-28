@@ -39,6 +39,8 @@ should be fitted.
 The wiring requires particular attention as on my device wires were not
 labelled on one end. Take care and check everything very carefully.
 
+VERY IMPORTANT: Check the voltage setting on your power supply (step 37 in the instructions) *before* you start assembly. You have to remove the heat bed to check it :-(.
+
 Another thing to be aware of is that some wiring is already fitted but
 tucked away in the base.
 You'll need to fish it out to connect it.

@@ -8,5 +8,8 @@ It was purchased in May 2017 for US$346.48 with free shipping to Australia from 
 * [[Useful links]]
 * [[Other Notes]]
 
-If you have questions or suggestions please raise a GitHub issue.
+If you have questions or suggestions please raise a GitHub [issue](https://github.com/alecthegeek/sunhokeyI4/issues).
+
+IMPORTANT NOTE: These notes are being updated and improved as I work with the device. Consider them to be draft, _you should verify anything I suggest here_.
+
 

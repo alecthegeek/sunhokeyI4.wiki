@@ -4,8 +4,8 @@ The printer arrives as single box of parts.
 
 For reference, that sheet of paper is A4 size
 
-A top tray contains the vertical frame, top acrylic panel, motors, sensors, screws,
-X bar and most other components.
+A top tray contains the vertical frame, acrylic panels, motors, sensors, screws,
+X axis bar and most other components.
 
 [[box2.jpg]]
 
@@ -23,7 +23,7 @@ When you get all the parts spread on the table this is what you end up with
 
 [[box6.jpg]]
 
-The first the problem is to locate the SS card with the instructions. It's in the bag
+The first the problem is to locate the SD card with the instructions. It's in the bag
 miscellaneous parts from the bottom of the box.
 
 [[box5.jpg]]
@@ -39,10 +39,23 @@ should be fitted.
 The wiring requires particular attention as on my device wires were not
 labelled on one end. Take care and check everything very carefully.
 
-Another thing to be aware of is that some wiring is already fitted but
+* Check the voltage setting on your power supply (step 37 in the instructions) *before* you start assembly. You have to remove the heat bed to check it if you wait until step 27 :-(.
+
+* When wiring up the extruder assembly be careful to wire up the power supply for the heater (thicker wires) and
+the fan to the correct sockets.
+
+* Another thing to be aware of is that some wiring is already fitted but
 tucked away in the base.
 You'll need to fish it out to connect it.
 
 Good vide about wiring on 3D printer
 
 [![Wiring Video](https://img.youtube.com/vi/Ta5rP8YcYaI/0.jpg)](https://www.youtube.com/watch?v=Ta5rP8YcYaI)
+=======
+* When plugging wiring into the circuit board it's probably worth wearing an antistatic strap if you have -- although you will need to connect the machine and yourself to earth. It's quite easy to touch the board in the cramped space.
+
+* It's very easy to get the wire plugs for the Z and Y axis sensors mixed up. They are located close together
+and are not labeled. Make sure you need enough slack wire to able to switch them easily if testing does show
+they need to be swapped.
+
+

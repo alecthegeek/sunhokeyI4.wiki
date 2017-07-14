@@ -43,3 +43,6 @@ Another thing to be aware of is that some wiring is already fitted but
 tucked away in the base.
 You'll need to fish it out to connect it.
 
+Good vide about wiring on 3D printer
+
+[![Wiring Video](https://img.youtube.com/vi/Ta5rP8YcYaI/0.jpg)](https://www.youtube.com/watch?v=Ta5rP8YcYaI)

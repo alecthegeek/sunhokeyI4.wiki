@@ -1,4 +1,21 @@
+# Hardware Setup
+
+
 There are no setup instructions provided :-(
+
+## Bed Leveling
+
+Video guide to bed levelling
+
+[![Bed Levelling Video](https://img.youtube.com/vi/ED1Gxvw2Rmw/0.jpg)](https://www.youtube.com/watch?v=ED1Gxvw2Rmw)
+
+
+## Putting tension on the X belt
+
+#TODO
+
+# Sotfware Setup
+
 
 In order to use a 3D printer you need three different bits of software.
 
@@ -9,13 +26,8 @@ In order to use a 3D printer you need three different bits of software.
 3. Slicer software that takes your STL model and converts it to gcode that is understood by the printer. I am using Slic3R
 
 
-# Setting up Slic3r
+## Setting up Slic3r
 
 Suggested Settings. To be verified
 
 https://makerware.thingiverse.com/groups/prusa-i3/topic:5700#comment-1118777
-
-
-# Putting tension on the X belt
-
-
